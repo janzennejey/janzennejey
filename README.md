@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Janzenne Jay
+IoT Engineering Student | Data Annotation Practitioner | ESP32 / Arduino Hobbyist
 
-<!--
-**janzennejey/janzennejey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 My focus
+- Computer vision data annotation (bounding box / object selection)
+- Embedded IoT projects with Arduino & ESP32
 
-Here are some ideas to get you started:
+🛠️ Tools I use
+- Annotation: CVAT, Label Studio
+- Embedded: Arduino IDE, ESP32, C/C++
+- Others: Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🗣️ Language Mastery
+- English: Fluent
+- Filipino (Tagalog): Native
+- Chinese: Conversational
+
+📂 My Projects
+### 1. Object Selection Annotation Project
+Sample object detection annotation practice. Includes annotated screenshots, class list, and YOLO label exports.
+[View Project]
+
+### 2. ESP32 Arduino Project
+My first embedded prototype with sensors, source code, wiring photos and demo notes.
+[View Project]
+
