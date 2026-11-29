@@ -28,7 +28,10 @@ IoT Engineering Student | Data Annotation Practitioner | ESP32 / Arduino Hobbyis
 Sample object detection annotation practice. Includes annotated screenshots, class list, and YOLO label exports.
 [View Project](https://github.com/janzennejey/Data-Annotation-Project)
 
-2. ESP32 Arduino Project
+2. ESP32 Arduino Project (IoT Project)
 My first embedded prototype with sensors, source code, wiring photos and demo notes.
 [View Project]
 
+3. Phone Holder (3D Modeling Project)
+Designed in Creo Parametric 3D. Sturdy desktop phone stand, optimized for 3D printing.
+[View Project] 
