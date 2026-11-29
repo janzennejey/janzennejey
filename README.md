@@ -8,7 +8,7 @@ IoT Engineering Student | Data Annotation Practitioner | ESP32 / Arduino Hobbyis
 🛠️ Tools I use
 - Annotation: CVAT, Label Studio
 - Embedded: Arduino IDE, ESP32, C/C++, Python
-- Others: Creo Parametric(3d)
+- Others: Creo Parametric(3d), AutoCad, Blender
 
 🗣️ Language Mastery
 - English: Fluent
