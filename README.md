@@ -14,7 +14,15 @@ IoT Engineering Student | Data Annotation Practitioner | ESP32 / Arduino Hobbyis
 - English: Fluent
 - Filipino (Tagalog): Native
 - Chinese: Conversational
-
+  
+🎓 Education
+- Jiangsu University of Technology (China) | Internet of Things Engineering (IOTP)
+  Upgrading student | Focus: Embedded systems, STM32, IoT hardware
+- Jiuquan Vocational and Technical College (China) | Photovoltaic Engineering
+  09/2023 - 08/2026
+- Bicos National Highschool(Philippines) | TVL-EIM(Technical Vocational Livelihood - Electrical Installation and Maintenance)
+  08/2021 - 07/2023
+  
 📂 My Projects
 1. Object Selection Annotation Project
 Sample object detection annotation practice. Includes annotated screenshots, class list, and YOLO label exports.
