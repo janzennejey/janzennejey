@@ -18,9 +18,9 @@ IoT Engineering Student | Data Annotation Practitioner | ESP32 / Arduino Hobbyis
 🎓 Education
 - Jiangsu University of Technology (China) | Internet of Things Engineering (IOTP)
   Upgrading student | Focus: Embedded systems, STM32, IoT hardware
-- Jiuquan Vocational and Technical College (China) | Photovoltaic Engineering
+- Jiuquan Vocational and Technical College (China) | Photovoltaic Engineering |
   09/2023 - 08/2026
-- Bicos National Highschool(Philippines) |Technical Vocational Livelihood Electrical Installation and Maintenance
+- Bicos National Highschool(Philippines) |Technical Vocational Livelihood Electrical Installation and Maintenance |
   08/2021 - 07/2023
   
 📂 My Projects
