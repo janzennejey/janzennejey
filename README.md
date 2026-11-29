@@ -32,6 +32,6 @@ Sample object detection annotation practice. Includes annotated screenshots, cla
 My first embedded prototype with sensors, source code, wiring photos and demo notes.
 [View Project]
 
-3.3D Modeling Project
+3. 3D Modeling Project
 Designed in Creo Parametric 3D. Sturdy desktop phone stand, optimized for 3D printing.
 [View Project](https://github.com/janzennejey/3d-Projects)
