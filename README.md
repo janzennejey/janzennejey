@@ -34,4 +34,4 @@ My first embedded prototype with sensors, source code, wiring photos and demo no
 
 3.3D Modeling Project
 Designed in Creo Parametric 3D. Sturdy desktop phone stand, optimized for 3D printing.
-[View Project] (https://github.com/janzennejey/3d-Projects)
+[View Project](https://github.com/janzennejey/3d-Projects)
