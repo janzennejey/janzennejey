@@ -1,4 +1,4 @@
-# Hi, I'm Janzenne Jay
+# Hi, I'm Janzenne Jay Pantaleon
 IoT Engineering Student | Data Annotation Practitioner | ESP32 / Arduino Hobbyist
 
 🎯 My focus
@@ -7,8 +7,8 @@ IoT Engineering Student | Data Annotation Practitioner | ESP32 / Arduino Hobbyis
 
 🛠️ Tools I use
 - Annotation: CVAT, Label Studio
-- Embedded: Arduino IDE, ESP32, C/C++
-- Others: Git
+- Embedded: Arduino IDE, ESP32, C/C++, Python
+- Others: Creo Parametric(3d)
 
 🗣️ Language Mastery
 - English: Fluent
@@ -16,11 +16,11 @@ IoT Engineering Student | Data Annotation Practitioner | ESP32 / Arduino Hobbyis
 - Chinese: Conversational
 
 📂 My Projects
-### 1. Object Selection Annotation Project
+1. Object Selection Annotation Project
 Sample object detection annotation practice. Includes annotated screenshots, class list, and YOLO label exports.
 [View Project]
 
-### 2. ESP32 Arduino Project
+2. ESP32 Arduino Project
 My first embedded prototype with sensors, source code, wiring photos and demo notes.
 [View Project]
 
